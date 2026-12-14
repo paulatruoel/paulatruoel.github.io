@@ -355,7 +355,7 @@ ul ul, ul ol, ol ol, ol ul { margin: 0.3rem 0 0.3rem 1.5rem; }
 
 /* Headings: smaller gaps */
 h1, h2, h3, h4, h5, h6 { margin-top: 0.8rem; margin-bottom: 0.6rem; }
-h5 { font-size: 1.8rem; font-weight: 600; letter-spacing: 0; }
+h5 { font-size: 1.9rem; font-weight: 400; color: rgba(0, 105, 62, 1.0); }
 
 /* No trailing gap at the bottom of a box */
 .box > :last-child { margin-bottom: 0; }
