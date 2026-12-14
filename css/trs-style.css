@@ -359,3 +359,6 @@ h5 { font-size: 1.7rem; }
 
 /* No trailing gap at the bottom of a box */
 .box > :last-child { margin-bottom: 0; }
+
+/* The events box uses the "links" grid area, which centres text */
+.links h5, .links ul { text-align: left; }
