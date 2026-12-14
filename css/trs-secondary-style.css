@@ -379,3 +379,11 @@ table.contact td {
   text-align: left;
   line-height: 1.45;
 }
+
+/* Shorter banners on laptops/desktops only; phones unchanged */
+@media (min-width: 700px) {
+  .header img {
+    height: 200px;
+    object-fit: cover;
+  }
+}
