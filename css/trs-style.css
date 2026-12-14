@@ -370,3 +370,6 @@ h5 { font-size: 2rem; font-weight: 400; letter-spacing: 0; }
     object-fit: cover;
   }
 }
+
+/* More space under the headings in the events/talks box */
+.links h5 { margin-bottom: 1.2rem; }
