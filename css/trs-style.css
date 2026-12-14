@@ -362,3 +362,11 @@ h5 { font-size: 2rem; font-weight: 400; letter-spacing: 0; }
 
 /* The events box uses the "links" grid area, which centres text */
 .links h5, .links ul { text-align: left; }
+
+/* Shorter banners on laptops/desktops only; phones unchanged */
+@media (min-width: 700px) {
+  .header img {
+    height: 200px;
+    object-fit: cover;
+  }
+}
