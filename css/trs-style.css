@@ -336,3 +336,26 @@ hr.b15 {
   font-weight: bold;
   font-style: italic;
 }
+
+/* ===== Denser layout (overrides Skeleton + template defaults) ===== */
+
+/* Outer frame and spacing between boxes */
+.container { padding: 10px; }
+.wrapper   { gap: 12px; }
+
+/* Boxes: slightly less padding, normal text size (was 110%) */
+.box      { padding: 8px 14px; font-size: 100%; }
+.tightbox { font-size: 100%; }
+
+/* Text rhythm */
+body { line-height: 1.5; }
+p, ul, ol, dl, table, pre, blockquote, figure, form { margin-bottom: 1.2rem; }
+li { margin-bottom: 0.5rem; }
+ul ul, ul ol, ol ol, ol ul { margin: 0.3rem 0 0.3rem 1.5rem; }
+
+/* Headings: smaller gaps */
+h1, h2, h3, h4, h5, h6 { margin-top: 0.8rem; margin-bottom: 0.6rem; }
+h5 { font-size: 1.7rem; }
+
+/* No trailing gap at the bottom of a box */
+.box > :last-child { margin-bottom: 0; }
