@@ -369,3 +369,13 @@ h5 { font-size: 1.8rem; font-weight: 600; letter-spacing: 0; }
 
 /* No trailing gap at the bottom of a box */
 .box > :last-child { margin-bottom: 0; }
+
+table.contact { margin-bottom: 1rem; }
+table.contact th,
+table.contact td {
+  padding: 2px 14px 2px 0;
+  border-bottom: none;
+  vertical-align: top;
+  text-align: left;
+  line-height: 1.45;
+}
