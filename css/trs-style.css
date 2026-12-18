@@ -92,10 +92,10 @@ img.rounded-corners{
     grid-gap: 1em;
     grid-template-areas:
       "header"
+      "photo"
       "contact"
       "links"
-      "footer"
-      "photo";
+      "footer";
     background-color: #fff;
   }
 
