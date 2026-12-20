@@ -369,6 +369,40 @@ h5 { font-size: 2rem; font-weight: 400; letter-spacing: 0; }
     height: 200px;
     object-fit: cover;
   }
+
+	
+	/* ===== Photo after the first paragraph on phones, on the right otherwise ===== */
+.details { grid-area: details; }
+
+/* Keep the two text boxes looking like one continuous text */
+.contact { padding-bottom: 0; }
+.details { padding-top: 0; }
+
+/* Keep the photo's proportions */
+.photo     { align-self: start; }
+.photo img { height: auto; }
+
+.wrapper {
+  grid-template-areas:
+    "header"
+    "contact"
+    "photo"
+    "details"
+    "links"
+    "footer";
+}
+
+@media only screen and (min-width: 700px) {
+  .wrapper {
+    grid-template-rows: auto auto 1fr auto auto;
+    grid-template-areas:
+      "header  header"
+      "contact photo"
+      "details photo"
+      "links   links"
+      "footer  ...";
+  }
+}
 }
 
 /* More space under the headings in the events/talks box */
