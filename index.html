@@ -75,6 +75,37 @@ table.contact td {
   line-height: 1.45;
 }
 table.contact th { white-space: nowrap; }
+
+    /* Photo after the first paragraph on phones, on the right otherwise */
+  .details { grid-area: details; }
+
+  .box.contact { padding-bottom: 0; }
+  .box.details { padding-top: 0; }
+
+  .photo     { align-self: start; }
+  .photo img { height: auto; }
+
+  .wrapper {
+    grid-template-areas:
+      "header"
+      "contact"
+      "photo"
+      "details"
+      "links"
+      "footer";
+  }
+
+  @media only screen and (min-width: 700px) {
+    .wrapper {
+      grid-template-rows: auto auto 1fr auto auto;
+      grid-template-areas:
+        "header  header"
+        "contact photo"
+        "details photo"
+        "links   links"
+        "footer  ...";
+    }
+  }
 </style>
 
 <!--<div class="main box">
