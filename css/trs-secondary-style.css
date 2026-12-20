@@ -387,3 +387,6 @@ table.contact td {
     object-fit: cover;
   }
 }
+
+/* Nested lists: same text size as the main list */
+ul ul { font-size: 100%; }
